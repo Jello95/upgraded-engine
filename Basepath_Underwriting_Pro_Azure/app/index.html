@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#142838"><title>Basepath | Preservation Underwriting Pro</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="model.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="https://www.getbasepath.fyi/" target="_blank" rel="noopener">Base<span>path</span></a>
+  <div class="product-label">Preservation underwriting</div>
+  <div class="top-right"><span class="status"><i></i><span id="saveStatus">Browser storage</span></span><button class="top-btn" id="export">Export model</button><button class="top-btn" id="import">Import</button><input type="file" id="importFile" accept=".json,application/json" hidden></div>
+</header>
+<main class="workspace">
+  <div class="notice"><strong>Planning workspace</strong><span>Illustrative assumptions · Browser-local storage only · Verify program terms and actual expenses before underwriting.</span><button id="newModel">New model</button><button id="reset">Reset demo</button></div>
+  <section class="hero">
+    <div><div class="eyebrow">NYC PRESERVATION FINANCE</div><h1>Preservation underwriting</h1><p>Model the property, scope and development budget. Size permanent financing and project long-term cash flow.</p></div>
+    <label class="project-input">Project name<input id="projectName" type="text" maxlength="150" data-path="project"></label>
+  </section>
+  <section class="kpis" id="kpis" aria-label="Live project metrics"></section>
+  <nav class="tabs" id="tabs" aria-label="Underwriting tabs"></nav>
+  <div id="view"></div>
+  <footer>Independent Basepath prototype · Not an official HPD or CPC underwriting system. <a href="https://www.nyc.gov/assets/hpd/downloads/pdfs/services/cpc-maintenance-operations-standards.pdf" target="_blank" rel="noopener">2026 CPC M&amp;O</a> · <a href="https://www.nyc.gov/site/hpd/services-and-information/loan-program-finder.page" target="_blank" rel="noopener">HPD program terms</a></footer>
+</main>
+<div id="toast" role="status"></div>
+</body>
+</html>
